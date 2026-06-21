@@ -26,6 +26,10 @@
 
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=sahilbind05&layout=compact)
 
+## 🏆 LeetCode Stats
+
+![LeetCode Stats](https://leetcard.jacoblin.cool/sahilbind05?theme=dark&font=baloo&ext=heatmap)
+
 ## 🛠️ Tech Stack
 
 ### Languages
@@ -56,7 +60,7 @@ Git • GitHub • VS Code • Firebase Hosting • Gemini API • Groq API
 
 ## 🌟 Featured Projects
 
-### 🚀 Produx AI
+### 🚀 Produx AI 
 
 AI-powered productivity platform used by 30+ users.
 
