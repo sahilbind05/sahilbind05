@@ -32,13 +32,16 @@
 
 ---
 
-# 📊 GitHub Stats
+## 📊 GitHub Profile
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=sahilbind05&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sahilbind05&layout=compact&theme=tokyonight&hide_border=true"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sahilbind05&theme=github_dark" width="100%"/>
 </p>
 
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sahilbind05&theme=github_dark"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sahilbind05&theme=github_dark"/>
+</p>
 ---
 
 # 🏆 LeetCode Stats
@@ -170,9 +173,7 @@ React • Vite • Tailwind CSS • Firebase Hosting
 <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 
-<a href="mailto:bindsahil9@gmail.com">
-<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bindsahil9@gmail.com)
 
 </p>
 
