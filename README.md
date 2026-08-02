@@ -130,7 +130,7 @@ React • Vite • Tailwind CSS • Firebase Hosting
 
 # 📈 Current Focus
 
-- 📚 Solving LeetCode daily (90+ problems solved)
+- 📚 Solving LeetCode daily (120+ problems solved)
 - 🌱 Learning Spring Boot & Backend Development
 - 🤖 Building AI-powered Full Stack Applications
 - 💼 Preparing for Software Development Internships & Placements
@@ -138,10 +138,11 @@ React • Vite • Tailwind CSS • Firebase Hosting
 ---
 
 # 🏆 Certifications
-
+- 🏅 5-Day AI Agents: Intensive Vibe Coding Course With Google - Google for Developers
+- 🏅 Introduction to morden AI - Cisco Networking Academy
 - 🏅 AI Fundamentals — IBM SkillsBuild & Cisco Networking Academy
 - 🏅 Generative AI Mastermind — Outskill
-- 🏅 MongoDB Overview: Core Concepts & Architecture
+- 🏅 MongoDB Overview: Core Concepts & Architecture- MongoDB
 - 🏅 Complete Java — KnowledgeGate
 
 ---
